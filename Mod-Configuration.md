@@ -10,7 +10,7 @@ There the mod we supported are: [CustomSkinLoader](http://www.mcbbs.net/thread-2
 
 The configuration is located in `.minecraft/CustomSkinLoader/CustomSkinLoader.json`, and it is just like this:
 
-```
+```json
 {
     "enable": true,
     "loadlist": [
@@ -29,7 +29,7 @@ The configuration is located in `.minecraft/CustomSkinLoader/CustomSkinLoader.js
 
 The important thing you need to do is to add the root url of your skin server to the `loadlist` dict:
 
-```
+```json
 {
     "enable": true,
     "loadlist": [
