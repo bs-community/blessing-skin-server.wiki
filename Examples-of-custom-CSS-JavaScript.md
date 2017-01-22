@@ -2,10 +2,14 @@
 
 ### 自定义关闭注册后首页的按钮文字
 
+JavaScript:
+
 ```js
 // 自定义注册按钮文字
 $('#btn-close-register').text('好看吗').prop('href', 'http://baidu.com');
 ```
+
+CSS:
 
 ```css
 /* 自定义按钮颜色的 CSS */
@@ -18,6 +22,8 @@ $('#btn-close-register').text('好看吗').prop('href', 'http://baidu.com');
 ### 添加首页导航链接
 
 如果需要添加多个链接，请按照实际情况修改 `links` 数组。
+
+JavaScript
 
 ```js
 (function($) {
@@ -36,4 +42,20 @@ $('#btn-close-register').text('好看吗').prop('href', 'http://baidu.com');
         dom.after(link);
     });
 })(jQuery);
+```
+
+### 用户中心首页积分的动画滚动效果
+
+```js
+$('#score').each(function () {
+    $(this).prop('counter',0).animate({
+        counter: $(this).text()
+    }, {
+        duration: 1500, // 动画持续时间，单位毫秒
+        easing: 'swing',
+        step: function (now) {
+            $(this).text(Math.ceil(now));
+        }
+    });
+});
 ```
