@@ -23,7 +23,7 @@ CSS:
 
 如果需要添加多个链接，请按照实际情况修改 `links` 数组。
 
-JavaScript
+JavaScript:
 
 ```js
 (function($) {
@@ -45,6 +45,8 @@ JavaScript
 ```
 
 ### 用户中心首页积分的动画滚动效果
+
+JavaScript:
 
 ```js
 $('#score').each(function () {
