@@ -4,4 +4,8 @@ Welcome to the blessing-skin-server wiki!
 
 https://github.com/printempw/blessing-skin-server/wiki/FAQ
 
+## 如何填写 `.env` 配置？
+
+https://github.com/printempw/blessing-skin-server/wiki/Introduction-of-fields-in-.env
+
 ## 全部 Wiki 内容请查看侧边栏👉 
