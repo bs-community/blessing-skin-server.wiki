@@ -18,9 +18,15 @@
 
 ### 安全相关
 
-1. `PWD_METHOD` 用户密码加密方式，可选的值有 MD5, SALTED2MD5, SHA256, SHA512, SALTED2SHA256, SALTED2SHA512
-2. `SALT` 用于 Token 和密码加密，请更改为任意随机字符串
+1. `PWD_METHOD` 用户密码加密方式，可选的值有：
+    - `MD5`, `SALTED2MD5`（加盐与不加的区别，下同）
+    - `SHA256`, `SALTED2SHA256`
+    - `SHA512`, `SALTED2SHA512`
+    - `CrazyCrypt1`（👈这狗日的算法 CrazyLogin 专用）
+2. `SALT` 盐用于 Token 和密码加密，请更改为任意随机字符串
 3. `APP_KEY` 用于框架内各种东西的加密，修改为任意 32 位字符串以保证安全（不得含有非 ASCII 字符）
+
+`SALT` 和 `APP_KEY` 都可以选择在安装时自动随机生成。
 
 ### 邮件相关
 
