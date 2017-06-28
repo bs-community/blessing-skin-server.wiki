@@ -1,6 +1,20 @@
-#「自定义 CSS JavaScript」功能的一些实例
+# 【自定义 CSS JavaScript】功能的一些实例
 
-### 自定义关闭注册后首页的按钮文字
+## 自定义登录/注册页背景图片
+
+CSS（自行按需修改）：
+
+```css
+/* 修改成自己的图片地址 */
+.login-page {
+    background-image: url("http://i2.muimg.com/1949/e560362e63a9080e.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center 0;
+}
+```
+
+## 自定义关闭注册后首页的按钮文字
 
 JavaScript:
 
@@ -19,7 +33,7 @@ CSS:
 }
 ```
 
-### 添加首页导航链接
+## 添加首页导航链接
 
 如果需要添加多个链接，请按照实际情况修改 `links` 数组。
 
@@ -44,7 +58,7 @@ JavaScript:
 })(jQuery);
 ```
 
-### 用户中心首页积分的动画滚动效果
+## 用户中心首页积分的动画滚动效果
 
 JavaScript:
 
