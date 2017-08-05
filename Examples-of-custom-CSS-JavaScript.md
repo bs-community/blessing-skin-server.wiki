@@ -14,6 +14,20 @@ CSS（自行按需修改）：
 }
 ```
 
+## 自定义首页顶栏文字颜色
+
+配合上一条使用，使用深色背景图片时会用到。
+
+```css
+.transparent .container .navbar-header a,
+.transparent .container .navbar-collapse a,
+.transparent .container a.dropdown-toggle,
+.transparent .container span {
+    /* 自行修改这里的颜色 */
+    color: #f1f1f1 !important;
+}
+```
+
 ## 自定义关闭注册后首页的按钮文字
 
 JavaScript:
