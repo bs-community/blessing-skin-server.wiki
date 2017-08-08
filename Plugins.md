@@ -4,7 +4,7 @@ Blessing Skin 提供了强大的插件系统，你可以通过各种各样的插
 
 官方的（我自己开发的）插件列表在这里：[官方插件列表](https://github.com/printempw/blessing-skin-server/wiki/%E5%AE%98%E6%96%B9%E6%8F%92%E4%BB%B6%E5%88%97%E8%A1%A8)
 
-还有其他一些第三方开发的插件可以在 [插件市场](http://plugin.gplane.win/home/market) 中查看。
+还有其他一些第三方开发的插件可以在 [插件市场](http://gplane.coding.me/bs-plugins-list) 中查看。
 
 ## 如何使用插件？
 
