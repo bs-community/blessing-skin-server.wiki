@@ -89,3 +89,19 @@ $('#score').each(function () {
     });
 });
 ```
+
+## 添加自定义 JavaScript 脚本引用
+
+默认后台「自定义 JavaScript」里填写的是 `<script>` 标签里面的内容，所以你无法直接在其中直接使用 `<script src="">` 引用外部 JavaScript 脚本。但是，你可以使用某些神秘的技巧来达成这一目的（其实就是 XSS 攻击的原理啦）。
+
+```html
+</script><!-- 在这里关闭原来的 script 标签 -->
+
+<!-- 添加你自己想要的脚本引用（不如说任意 HTML 标签都 OK） -->
+<script type="text/javascript" src="test.wtf.js">
+
+<!-- 打开新的 script 标签 -->
+<script type="text/javascript">
+```
+
+添加自定义 CSS 样式引用也是一样的道理，这里就不多赘述。需要注意的是，这个技巧的原理其实就是 XSS 攻击，如果被恶意利用，可能对你的用户造成某些不可逆的损失。所以不要在这里随便填其他人给的代码哦（笑）
