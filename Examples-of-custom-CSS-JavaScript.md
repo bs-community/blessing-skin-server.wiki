@@ -98,7 +98,7 @@ $('#score').each(function () {
 </script><!-- 在这里关闭原来的 script 标签 -->
 
 <!-- 添加你自己想要的脚本引用（不如说任意 HTML 标签都 OK） -->
-<script type="text/javascript" src="test.wtf.js">
+<script type="text/javascript" src="test.wtf.js"></script>
 
 <!-- 打开新的 script 标签 -->
 <script type="text/javascript">
