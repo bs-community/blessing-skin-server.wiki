@@ -120,7 +120,7 @@ INSERT INTO `options` (`option_name`, `option_value`) VALUES
 ('plugins_enabled'           , ''),
 ('copyright_prefer'          , '0'),
 ('score_per_closet_item'     , '0'),
-('favicon_url'               , 'dist/images/favicon.ico)';
+('favicon_url'               , 'dist/images/favicon.ico');
 ```
 
 这些配置项你也可以之后访问后台配置页面再次更改。
