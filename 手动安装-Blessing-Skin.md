@@ -31,7 +31,8 @@ CREATE TABLE IF NOT EXISTS `users` (
   `ip` varchar(32) NOT NULL,
   `permission` int(11) NOT NULL DEFAULT '0',
   `last_sign_at` datetime NOT NULL,
-  `register_at` datetime NOT NULL
+  `register_at` datetime NOT NULL,
+  PRIMARY KEY (`uid`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 
 CREATE TABLE IF NOT EXISTS `players` (
@@ -42,12 +43,14 @@ CREATE TABLE IF NOT EXISTS `players` (
   `tid_steve` int(11) NOT NULL,
   `tid_alex` int(11) NOT NULL,
   `tid_cape` int(11) NOT NULL,
-  `last_modified` datetime NOT NULL
+  `last_modified` datetime NOT NULL,
+  PRIMARY KEY (`pid`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 
 CREATE TABLE IF NOT EXISTS `closets` (
   `uid` int(11) NOT NULL AUTO_INCREMENT,
-  `textures` longtext NOT NULL
+  `textures` longtext NOT NULL,
+  PRIMARY KEY (`uid`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 
 CREATE TABLE IF NOT EXISTS `textures` (
@@ -59,13 +62,15 @@ CREATE TABLE IF NOT EXISTS `textures` (
   `size` int(11) NOT NULL,
   `uploader` int(11) NOT NULL,
   `public` int(11) NOT NULL,
-  `upload_at` datetime NOT NULL
+  `upload_at` datetime NOT NULL,
+  PRIMARY KEY (`tid`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 
 CREATE TABLE IF NOT EXISTS `options` (
   `id` int(20) unsigned NOT NULL AUTO_INCREMENT,
   `option_name` varchar(50) NOT NULL,
-  `option_value` longtext NOT NULL
+  `option_value` longtext NOT NULL,
+  PRIMARY KEY (`id`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 ```
 
