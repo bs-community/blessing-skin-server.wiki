@@ -1,5 +1,7 @@
 提问之前请先看看你的问题是否在以下列表中：
 
+> 提示：善用浏览器的 Ctrl + F 页内查找功能。
+
 ## 配置文件 `.env` 在哪？
 
 请仔细阅读 [Wiki - 如何填写 .env 配置文件？](https://github.com/printempw/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E5%A1%AB%E5%86%99-.env-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%EF%BC%9F)
@@ -76,6 +78,10 @@ example.com/raw/{tid}.png
 example.com/textures/{hash}
 ```
 
+## 游戏中不显示皮肤？
+
+请阅读 [Wiki - 游戏中不显示皮肤的可能原因](https://github.com/printempw/blessing-skin-server/wiki/%E6%B8%B8%E6%88%8F%E4%B8%AD%E4%B8%8D%E6%98%BE%E7%A4%BA%E7%9A%AE%E8%82%A4%E7%9A%84%E5%8F%AF%E8%83%BD%E5%8E%9F%E5%9B%A0)。
+
 ## 忘了密码咋办
 
 1. 使用皮肤站自带的「找回密码功能」
@@ -103,6 +109,16 @@ Permission 字段说明
 ## 如何同时对接论坛和登录插件？
 
 皮肤站对接至论坛，登录插件也对接至论坛即可。
+
+## Maximum function nesting level of '100' reached
+
+如果出现了类似这样的错误信息：
+
+```text
+PHP Fatal error: Maximum function nesting level of '100' reached, aborting! in /opt/app-root/src/vendor/composer/ClassLoader.php on line 344, referer: http://domain.com/setup/info
+```
+
+请修改 PHP 配置，关闭 XDebug 或修改其设置（具体操作请自行搜索）。
 
 ------------------
 
