@@ -55,6 +55,12 @@ location ~ /子目录名称/\.env {
 
 修改 `.htaccess` 中的 `RewriteBase /` 为 `RewriteBase /子目录名称`。
 
+## 我的 `nginx.conf` 配置文件在哪？
+
+问你自己啊，我怎么知道。
+
+实在不会就去用 Apache，简单方便。
+
 ## 如何对接 Authme/CrazyLogin/Discuz？
 
 请去插件市场下载数据对接插件。
