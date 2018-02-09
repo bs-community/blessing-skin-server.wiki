@@ -1,0 +1,1 @@
+请转至 👉 [如何填写 `.env` 配置文件](https://github.com/printempw/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E5%A1%AB%E5%86%99-.env-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
