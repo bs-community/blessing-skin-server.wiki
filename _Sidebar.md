@@ -6,7 +6,7 @@
 ----------
 
 * 提问前必读
-  * [FAQ 👈](https://github.com/printempw/blessing-skin-server/wiki/FAQ)
+  * [FAQ 常见问题 👈](https://github.com/printempw/blessing-skin-server/wiki/FAQ)
   * [报告问题的正确姿势](https://github.com/printempw/blessing-skin-server/wiki/%E6%8A%A5%E5%91%8A%E9%97%AE%E9%A2%98%E7%9A%84%E6%AD%A3%E7%A1%AE%E5%A7%BF%E5%8A%BF)
 * 安装与使用
   * [版本说明](https://github.com/printempw/blessing-skin-server/wiki/%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E)
