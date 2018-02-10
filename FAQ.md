@@ -2,6 +2,25 @@
 
 > 提示：善用浏览器的 Ctrl + F 页内查找功能。
 
+## 🌚👉 问题目录 ToC 👈🌚
+* [配置文件 .env 在哪？](#user-content-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6-env-%E5%9C%A8%E5%93%AA)
+* [目录下没有 setup 这个文件夹啊，怎么访问？](#user-content-%E7%9B%AE%E5%BD%95%E4%B8%8B%E6%B2%A1%E6%9C%89-setup-%E8%BF%99%E4%B8%AA%E6%96%87%E4%BB%B6%E5%A4%B9%E5%95%8A%E6%80%8E%E4%B9%88%E8%AE%BF%E9%97%AE)
+* [500 Internal Server Error](#user-content-500-internal-server-error)
+* [404 Not Found](#user-content-404-not-found)
+* [Deprecated $HTTP_RAW_POST_DATA](#user-content-deprecated-http_raw_post_data)
+* [Maximum function nesting level of '100' reached](#user-content-maximum-function-nesting-level-of-100-reached)
+* [只有图片无法显示，其他都正常](#user-content-%E5%8F%AA%E6%9C%89%E5%9B%BE%E7%89%87%E6%97%A0%E6%B3%95%E6%98%BE%E7%A4%BA%E5%85%B6%E4%BB%96%E9%83%BD%E6%AD%A3%E5%B8%B8)
+* [如何将皮肤站安装在子目录？](#user-content-%E5%A6%82%E4%BD%95%E5%B0%86%E7%9A%AE%E8%82%A4%E7%AB%99%E5%AE%89%E8%A3%85%E5%9C%A8%E5%AD%90%E7%9B%AE%E5%BD%95)
+* [我的 nginx.conf 配置文件在哪？](#user-content-%E6%88%91%E7%9A%84-nginxconf-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E5%9C%A8%E5%93%AA)
+* [如何对接 Authme/CrazyLogin/Discuz？](#user-content-%E5%A6%82%E4%BD%95%E5%AF%B9%E6%8E%A5-authmecrazylogindiscuz)
+* [上传的皮肤跑哪里去了？](#user-content-%E4%B8%8A%E4%BC%A0%E7%9A%84%E7%9A%AE%E8%82%A4%E8%B7%91%E5%93%AA%E9%87%8C%E5%8E%BB%E4%BA%86)
+* [那我要怎么直接访问皮肤文件？](#user-content-%E9%82%A3%E6%88%91%E8%A6%81%E6%80%8E%E4%B9%88%E7%9B%B4%E6%8E%A5%E8%AE%BF%E9%97%AE%E7%9A%AE%E8%82%A4%E6%96%87%E4%BB%B6)
+* [游戏中不显示皮肤？](#user-content-%E6%B8%B8%E6%88%8F%E4%B8%AD%E4%B8%8D%E6%98%BE%E7%A4%BA%E7%9A%AE%E8%82%A4)
+* [忘了密码咋办](#user-content-%E5%BF%98%E4%BA%86%E5%AF%86%E7%A0%81%E5%92%8B%E5%8A%9E)
+* [手贱开了邮箱验证咋办？](#user-content-%E6%89%8B%E8%B4%B1%E5%BC%80%E4%BA%86%E9%82%AE%E7%AE%B1%E9%AA%8C%E8%AF%81%E5%92%8B%E5%8A%9E)
+* [如何设置第二个超级管理员？](#user-content-%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AE%E7%AC%AC%E4%BA%8C%E4%B8%AA%E8%B6%85%E7%BA%A7%E7%AE%A1%E7%90%86%E5%91%98)
+* [如何同时对接论坛和登录插件？](#user-content-%E5%A6%82%E4%BD%95%E5%90%8C%E6%97%B6%E5%AF%B9%E6%8E%A5%E8%AE%BA%E5%9D%9B%E5%92%8C%E7%99%BB%E5%BD%95%E6%8F%92%E4%BB%B6)
+
 ## 配置文件 `.env` 在哪？
 
 请仔细阅读 [Wiki - 如何填写 .env 配置文件？](https://github.com/printempw/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E5%A1%AB%E5%86%99-.env-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%EF%BC%9F)
@@ -49,6 +68,16 @@ Deprecated: Automatically populating $HTTP_RAW_POST_DATA is deprecated and will 
 3. 找到了吗？把 `=` 等于符号右边的数字设置为 `-1`；
 4. 如果你用的是 Nginx，请重启 php-fpm，Apache 用户一般不用做什么；
 5. 只要命运的齿轮没有出差错，你不会再看到类似的报错了。
+
+## Maximum function nesting level of '100' reached
+
+如果出现了类似这样的错误信息：
+
+```text
+PHP Fatal error: Maximum function nesting level of '100' reached, aborting! in /opt/app-root/src/vendor/composer/ClassLoader.php on line 344, referer: http://domain.com/setup/info
+```
+
+请修改 PHP 配置，关闭 XDebug 或修改其设置（具体操作请自行搜索）。
 
 ## 只有图片无法显示，其他都正常
 
@@ -135,16 +164,6 @@ Permission 字段说明
 ## 如何同时对接论坛和登录插件？
 
 皮肤站对接至论坛，登录插件也对接至论坛即可。
-
-## Maximum function nesting level of '100' reached
-
-如果出现了类似这样的错误信息：
-
-```text
-PHP Fatal error: Maximum function nesting level of '100' reached, aborting! in /opt/app-root/src/vendor/composer/ClassLoader.php on line 344, referer: http://domain.com/setup/info
-```
-
-请修改 PHP 配置，关闭 XDebug 或修改其设置（具体操作请自行搜索）。
 
 ------------------
 
