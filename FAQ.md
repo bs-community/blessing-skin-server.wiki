@@ -30,6 +30,26 @@
 
 如果所有页面（包括 `/index.php`）都是 404，请检查你自己的 Web 服务器配置。
 
+## Deprecated $HTTP_RAW_POST_DATA
+
+如果你的站点出现了如下错误（一般只会发生在你点了某个按钮之后）：
+
+```text
+Deprecated: Automatically populating $HTTP_RAW_POST_DATA is deprecated and will be removed in a future version. To avoid this warning set 'always_populate_raw_post_data' to '-1' in php.ini and use the php://input stream instead. in Unknown on line 0
+```
+
+![error screenshot](https://i.loli.net/2018/02/10/5a7eb109a7b43.png)
+
+**这是你 PHP 设置出了问题，需要修改 `php.ini` 文件。** 如果你是虚拟主机，那么抱歉爱莫能助出门左拐请。
+
+基本上你把这个报错拿去翻译一下，就可以很清晰地知道如何操作了。我这里再复述一遍：
+
+1. 打开 `php.ini` 文件……你问我这个文件在哪？随便去哪里下载个 PHP 探针（搜索引擎是你的好朋友），打开 `phpinfo()` 就可以看到你目前的 `php.ini` 配置文件所在目录了；
+2. 搜索 `always_populate_raw_post_data` 字样；
+3. 找到了吗？把 `=` 等于符号右边的数字设置为 `-1`；
+4. 如果你用的是 Nginx，请重启 php-fpm，Apache 用户一般不用做什么；
+5. 只要命运的齿轮没有出差错，你不会再看到类似的报错了。
+
 ## 只有图片无法显示，其他都正常
 
 请参考：[Issue #46 - 图片无法显示](https://github.com/printempw/blessing-skin-server/issues/46)
