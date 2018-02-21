@@ -18,6 +18,7 @@
 * [游戏中不显示皮肤？](#user-content-%E6%B8%B8%E6%88%8F%E4%B8%AD%E4%B8%8D%E6%98%BE%E7%A4%BA%E7%9A%AE%E8%82%A4)
 * [忘了密码咋办](#user-content-%E5%BF%98%E4%BA%86%E5%AF%86%E7%A0%81%E5%92%8B%E5%8A%9E)
 * [手贱开了邮箱验证咋办？](#user-content-%E6%89%8B%E8%B4%B1%E5%BC%80%E4%BA%86%E9%82%AE%E7%AE%B1%E9%AA%8C%E8%AF%81%E5%92%8B%E5%8A%9E)
+* [如何开启皮肤库评论区？](#user-content-%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E7%9A%AE%E8%82%A4%E5%BA%93%E8%AF%84%E8%AE%BA%E5%8C%BA)
 * [如何设置第二个超级管理员？](#user-content-%E5%A6%82%E4%BD%95%E8%AE%BE%E7%BD%AE%E7%AC%AC%E4%BA%8C%E4%B8%AA%E8%B6%85%E7%BA%A7%E7%AE%A1%E7%90%86%E5%91%98)
 * [如何同时对接论坛和登录插件？](#user-content-%E5%A6%82%E4%BD%95%E5%90%8C%E6%97%B6%E5%AF%B9%E6%8E%A5%E8%AE%BA%E5%9D%9B%E5%92%8C%E7%99%BB%E5%BD%95%E6%8F%92%E4%BB%B6)
 
@@ -147,6 +148,12 @@ example.com/textures/{hash}
 
 1. 删除 `plugins` 目录下的 `register-email-validation` 文件夹
 2. 清空或按需修改数据库 `options` 表中的 `plugins_enabled` 的值
+
+## 如何开启皮肤库评论区？
+
+在【站点配置 > 评论代码】中填入你的评论代码即可。
+
+你问我评论代码是什么？敬请搜索「第三方评论系统」。
 
 ## 如何设置第二个超级管理员？
 
