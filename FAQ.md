@@ -16,6 +16,7 @@
 * [上传的皮肤跑哪里去了？](#user-content-%E4%B8%8A%E4%BC%A0%E7%9A%84%E7%9A%AE%E8%82%A4%E8%B7%91%E5%93%AA%E9%87%8C%E5%8E%BB%E4%BA%86)
 * [那我要怎么直接访问皮肤文件？](#user-content-%E9%82%A3%E6%88%91%E8%A6%81%E6%80%8E%E4%B9%88%E7%9B%B4%E6%8E%A5%E8%AE%BF%E9%97%AE%E7%9A%AE%E8%82%A4%E6%96%87%E4%BB%B6)
 * [游戏中不显示皮肤？](#user-content-%E6%B8%B8%E6%88%8F%E4%B8%AD%E4%B8%8D%E6%98%BE%E7%A4%BA%E7%9A%AE%E8%82%A4)
+* [如何上传 鞘翅/翅膀/Elytra 的材质？](#user-content-%E5%A6%82%E4%BD%95%E4%B8%8A%E4%BC%A0-%E9%9E%98%E7%BF%85%E7%BF%85%E8%86%80elytra-%E7%9A%84%E6%9D%90%E8%B4%A8)
 * [忘了密码咋办](#user-content-%E5%BF%98%E4%BA%86%E5%AF%86%E7%A0%81%E5%92%8B%E5%8A%9E)
 * [手贱开了邮箱验证咋办？](#user-content-%E6%89%8B%E8%B4%B1%E5%BC%80%E4%BA%86%E9%82%AE%E7%AE%B1%E9%AA%8C%E8%AF%81%E5%92%8B%E5%8A%9E)
 * [如何开启皮肤库评论区？](#user-content-%E5%A6%82%E4%BD%95%E5%BC%80%E5%90%AF%E7%9A%AE%E8%82%A4%E5%BA%93%E8%AF%84%E8%AE%BA%E5%8C%BA)
@@ -137,6 +138,23 @@ example.com/textures/{hash}
 ## 游戏中不显示皮肤？
 
 请阅读 [Wiki - 游戏中不显示皮肤的可能原因](https://github.com/printempw/blessing-skin-server/wiki/%E6%B8%B8%E6%88%8F%E4%B8%AD%E4%B8%8D%E6%98%BE%E7%A4%BA%E7%9A%AE%E8%82%A4%E7%9A%84%E5%8F%AF%E8%83%BD%E5%8E%9F%E5%9B%A0)。
+
+## 如何上传 鞘翅/翅膀/Elytra 的材质？
+
+鞘翅的材质是画在披风上的，自己设置一个带鞘翅材质的披风就可以了。
+
+![Snipaste_2018-02-22_11-27-15.png](https://i.loli.net/2018/02/22/5a8e38fe9adfa.png)
+
+具体请参考 Minecraft Wiki：
+
+- https://minecraft-zh.gamepedia.com/index.php?title=%E9%9E%98%E7%BF%85&variant=zh
+- https://minecraft-zh.gamepedia.com/index.php?title=%E6%8A%AB%E9%A3%8E&variant=zh
+
+如何在皮肤库中查看一个披风是否带有鞘翅材质？
+
+在皮肤库材质详情页的「详细信息」中，点击 Hash 右侧的链接查看披风原图即可。
+
+![Snipaste_2018-02-22_11-32-00.png](https://i.loli.net/2018/02/22/5a8e39b911792.png)
 
 ## 忘了密码咋办
 
