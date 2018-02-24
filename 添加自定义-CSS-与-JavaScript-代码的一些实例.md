@@ -30,6 +30,24 @@ CSS（自行按需修改）：
 }
 ```
 
+## 为 3D 皮肤预览中的模型添加阴影
+
+CSS（其中参数自行调整，详见 [MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/drop-shadow)）：
+
+```css
+/* 皮肤站版本 v3.3.2 及以下的用这个 */
+#skinpreview canvas {
+    filter: drop-shadow(-5px 5px 10px rgba(0, 0, 0, 0.3));
+}
+
+/* v3.4.0 及以上的用这个 */
+#preview-3d-container canvas {
+    filter: drop-shadow(-5px 5px 10px rgba(0, 0, 0, 0.3));
+}
+```
+
+![Snipaste_2018-02-24_16-15-45.png](https://i.loli.net/2018/02/24/5a911f3c7f130.png)
+
 ## 自定义关闭注册后首页的按钮文字
 
 JavaScript:
