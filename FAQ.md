@@ -5,6 +5,7 @@
 ## 🌚👉 问题目录 ToC 👈🌚
 * [配置文件 .env 在哪？](#user-content-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6-env-%E5%9C%A8%E5%93%AA)
 * [目录下没有 setup 这个文件夹啊，怎么访问？](#user-content-%E7%9B%AE%E5%BD%95%E4%B8%8B%E6%B2%A1%E6%9C%89-setup-%E8%BF%99%E4%B8%AA%E6%96%87%E4%BB%B6%E5%A4%B9%E5%95%8A%E6%80%8E%E4%B9%88%E8%AE%BF%E9%97%AE)
+* [提示「根目录下没有 vendor 文件夹」？](#user-content-%E6%8F%90%E7%A4%BA%E6%A0%B9%E7%9B%AE%E5%BD%95%E4%B8%8B%E6%B2%A1%E6%9C%89-vendor-%E6%96%87%E4%BB%B6%E5%A4%B9)
 * [500 Internal Server Error](#user-content-500-internal-server-error)
 * [404 Not Found](#user-content-404-not-found)
 * [Deprecated $HTTP_RAW_POST_DATA](#user-content-deprecated-http_raw_post_data)
@@ -30,6 +31,13 @@
 ## 目录下没有 `setup` 这个文件夹啊，怎么访问？
 
 这是因为 Blessing Skin v3 使用了 URL 重写来实现路由功能（即俗称的伪静态），具体请自行搜索。
+
+## 提示「根目录下没有 `vendor` 文件夹」？
+
+嗯，有两种解决方法：
+
+1. 自己使用 composer 安装依赖库
+2. 给我认认真真地再看一遍 [Wiki - 快速安装向导 - 下载安装包](https://github.com/printempw/blessing-skin-server/wiki/%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%85%E5%90%91%E5%AF%BC#%EF%B8%8F-%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%8C%85)
 
 ## 500 Internal Server Error
 
