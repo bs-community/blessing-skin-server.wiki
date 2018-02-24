@@ -48,6 +48,36 @@ CSS（其中参数自行调整，详见 [MDN](https://developer.mozilla.org/en-U
 
 ![Snipaste_2018-02-24_16-15-45.png](https://i.loli.net/2018/02/24/5a911f3c7f130.png)
 
+## 自定义 3D 预览的默认动画
+
+目前皮肤站默认 3D 皮肤预览的动画是「行走 + 旋转」，你可以通过以下代码修改这个默认值。
+
+JavaScript（仅支持 v3.4.0 以上版本）：
+
+```javascript
+initSkinViewer = function (cameraPositionZ = 70) {
+    disposeSkinViewer();
+    $.msp.viewer = new skinview3d.SkinViewer($.msp.config);
+    $.msp.viewer.camera.position.z = cameraPositionZ;
+    $.msp.viewer.animation = new skinview3d.CompositeAnimation();
+    $.msp.handles.walk   = $.msp.viewer.animation.add(skinview3d.WalkingAnimation);
+    $.msp.handles.run    = $.msp.viewer.animation.add(skinview3d.RunningAnimation);
+    $.msp.handles.rotate = $.msp.viewer.animation.add(skinview3d.RotatingAnimation);
+    $.msp.control = skinview3d.createOrbitControls($.msp.viewer);
+
+    /**
+     * 如果你不知道【本行以上】那些东西是什么的话，就不要乱改
+     * 
+     * 修改【本行以下】的代码以自定义默认动画
+     * 设置为 true 表示关闭（暂停），false 表示开启
+     * 同时开启行走和奔跑动画的话会变得很奇妙（笑）
+     */
+    $.msp.handles.walk.paused   = true;  // 关闭行走动画
+    $.msp.handles.run.paused    = false; // 开启奔跑动画
+    $.msp.handles.rotate.paused = true;  // 关闭旋转动画
+}
+```
+
 ## 自定义关闭注册后首页的按钮文字
 
 JavaScript:
