@@ -15,7 +15,7 @@
 > 是的，目前只有一个源可用。
 
 ```
-https://resources.zqstudio.top/
+https://resources.zqstudio.top
 ```
 
 欢迎提交新的公共 CDN 源。
