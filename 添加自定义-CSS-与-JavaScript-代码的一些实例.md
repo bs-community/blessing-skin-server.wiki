@@ -107,8 +107,8 @@ JavaScript:
 (function($) {
     // 需要添加的链接
     var links = [
-        '<li><a href="http://baidu.com">傻逼</a></li>',
-        '<li><a href="https://prinzeugen.net">智障</a></li>'
+        '<li><a href="http://baidu.com">这是第一个链接</a></li>',
+        '<li><a href="https://prinzeugen.net">这是第二个链接</a></li>'
     ];
 
     // 0 为从「首页」开始添加，1 为从「皮肤库」开始，以此类推
