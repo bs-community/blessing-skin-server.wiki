@@ -89,6 +89,16 @@ PHP Fatal error: Maximum function nesting level of '100' reached, aborting! in /
 
 请修改 PHP 配置，关闭 XDebug 或修改其设置（具体操作请自行搜索）。
 
+## Maximum function nesting level of '100' reached
+
+如果出现了类似这样的错误信息：
+
+```text
+Warning: getdate(): It is not safe to rely on the system's timezone settings. You are *required* to use the date.timezone setting or the date_default_timezone_set() function. In case you used any of those methods and you are still getting this warning, you most likely misspelled the timezone identifier. We selected the timezone 'UTC' for now, but please set date.timezone to select your timezone.
+```
+
+请打开你的 `php.ini` 文件（不知道在哪的话请看上上条），找到 `date.timezone` 项的值并设置为 `Asia/Shanghai`。
+
 ## 只有图片无法显示，其他都正常
 
 请参考：[Issue #46 - 图片无法显示](https://github.com/printempw/blessing-skin-server/issues/46)
