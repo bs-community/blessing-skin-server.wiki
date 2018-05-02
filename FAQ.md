@@ -10,6 +10,7 @@
 * [404 Not Found](#user-content-404-not-found)
 * [Deprecated $HTTP_RAW_POST_DATA](#user-content-deprecated-http_raw_post_data)
 * [Maximum function nesting level of '100' reached](#user-content-maximum-function-nesting-level-of-100-reached)
+* [getdate(): It is not safe to rely on the system's timezone settings](#getdate-it-is-not-safe-to-rely-on-the-systems-timezone-settings)
 * [只有图片无法显示，其他都正常](#user-content-%E5%8F%AA%E6%9C%89%E5%9B%BE%E7%89%87%E6%97%A0%E6%B3%95%E6%98%BE%E7%A4%BA%E5%85%B6%E4%BB%96%E9%83%BD%E6%AD%A3%E5%B8%B8)
 * [如何将皮肤站安装在子目录？](#user-content-%E5%A6%82%E4%BD%95%E5%B0%86%E7%9A%AE%E8%82%A4%E7%AB%99%E5%AE%89%E8%A3%85%E5%9C%A8%E5%AD%90%E7%9B%AE%E5%BD%95)
 * [我的 nginx.conf 配置文件在哪？](#user-content-%E6%88%91%E7%9A%84-nginxconf-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E5%9C%A8%E5%93%AA)
@@ -89,7 +90,7 @@ PHP Fatal error: Maximum function nesting level of '100' reached, aborting! in /
 
 请修改 PHP 配置，关闭 XDebug 或修改其设置（具体操作请自行搜索）。
 
-## Maximum function nesting level of '100' reached
+## getdate(): It is not safe to rely on the system's timezone settings
 
 如果出现了类似这样的错误信息：
 
