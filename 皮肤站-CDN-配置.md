@@ -10,13 +10,22 @@
 
 ### 目前可用的公共 CDN
 
-由第三方维护，在插件配置页填入如下地址即可：
+由第三方维护，选择其中一个地址填入「静态文件 CDN」插件配置页面中即可。
 
-> 是的，目前只有一个源可用。
+#### 1.
 
 ```
 https://resources.zqstudio.top
 ```
+
+#### 2.
+
+```
+https://bs.honokacloud.com
+```
+
+> This site is hosted by HonokaCloud. 
+> If you wish to donate, you can [buy me a coffee](https://buymeacoff.ee/dzpaji).
 
 欢迎提交新的公共 CDN 源。
 
