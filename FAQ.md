@@ -76,7 +76,7 @@ Deprecated: Automatically populating $HTTP_RAW_POST_DATA is deprecated and will 
 
 1. 打开 `php.ini` 文件……你问我这个文件在哪？随便去哪里下载个 PHP 探针（搜索引擎是你的好朋友），打开 `phpinfo()` 就可以看到你目前的 `php.ini` 配置文件所在目录了；
 2. 搜索 `always_populate_raw_post_data` 字样；
-3. 找到了吗？把 `=` 等于符号右边的数字设置为 `-1`；
+3. 找到了吗？把 `=` 等于符号右边的数字设置为 `-1`（如果已经是 `-1` 了，请把行首的分号 `;` 删掉）；
 4. 如果你用的是 Nginx，请重启 php-fpm，Apache 用户一般不用做什么；
 5. 只要命运的齿轮没有出差错，你不会再看到类似的报错了。
 
