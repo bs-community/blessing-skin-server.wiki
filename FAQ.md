@@ -111,19 +111,19 @@ Warning: getdate(): It is not safe to rely on the system's timezone settings. Yo
 - Nginx
 
 ```
-location /子目录名称 {
-    try_files $uri $uri/ /子目录名称/index.php?$query_string;
+location /子目录名/ {
+    try_files $uri $uri/ /index.php?$query_string;
 }
 
-# Protect .env file
-location ~ /子目录名称/\.env {
-    deny all;
-}
+location ~ /子目录名/\. { deny all; }
+location /子目录名/storage { deny all; }
 ```
 
 - Apache
 
-修改 `.htaccess` 中的 `RewriteBase /` 为 `RewriteBase /子目录名称`。
+修改 `.htaccess` 中的 `RewriteBase /` 为 `RewriteBase /子目录名`。
+
+如果 `RewriteBase /` 这一句被注释了，请取消其注释（删去最前面的 `#` 符号）再编辑。
 
 ## 我的 `nginx.conf` 配置文件在哪？
 
