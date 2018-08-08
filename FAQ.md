@@ -100,6 +100,8 @@ Warning: getdate(): It is not safe to rely on the system's timezone settings. Yo
 
 请打开你的 `php.ini` 文件（不知道在哪的话请看上上条），找到 `date.timezone` 项的值并设置为 `Asia/Shanghai`。
 
+如果 `date.timezone` 这一项的最前面有一个半角分号 `;` 的话，请务必去掉。
+
 ## 只有图片无法显示，其他都正常
 
 请参考：[Issue #46 - 图片无法显示](https://github.com/printempw/blessing-skin-server/issues/46)
