@@ -32,6 +32,8 @@ CREATE TABLE IF NOT EXISTS `users` (
   `permission` int(11) NOT NULL DEFAULT '0',
   `last_sign_at` datetime NOT NULL,
   `register_at` datetime NOT NULL,
+  `verified` tinyint(1) NOT NULL DEFAULT '0',
+  `verification_token` varchar(255) NOT NULL DEFAULT '',
   PRIMARY KEY (`uid`)
 ) ENGINE=MyISAM DEFAULT CHARSET=utf8;
 
@@ -77,6 +79,14 @@ CREATE TABLE IF NOT EXISTS `options` (
 怎么运行 SQL 语句我就不多说了，不会的话还是放弃手动安装吧。
 
 注意，上面的 SQL 语句理论上适用于 Blessing Skin v3.1 及以上版本。
+
+## 😅 升级至 BS v3.5.0
+
+上面的 SQL 语句中，`verified` 和 `verification_token` 两个字段是 BS v3.5.0 新增的。
+
+一般情况下，升级脚本会自动帮你添加这两个字段。但是特殊情况下，自动升级脚本可能会失败。
+
+如果你在站点配置页看到了「安装不完全」的提示，那么请在数据库的 `users` 表中手动添加 `verified` 和 `verification_token` 两个字段（字段详情请参照上面的 SQL 语句，怎么添加字段我这里就不赘述了）。
 
 ## 😉 导入默认配置项
 
