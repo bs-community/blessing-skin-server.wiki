@@ -12,20 +12,7 @@
 
 由第三方维护，选择其中一个地址填入「静态文件 CDN」插件配置页面中即可。
 
-#### 1.
-
-```
-https://resources.zqstudio.top
-```
-
-#### 2.
-
-```
-https://bs.honokacloud.com
-```
-
-> This site is hosted by HonokaCloud. 
-> If you wish to donate, you can [buy me a coffee](https://buymeacoff.ee/dzpaji).
+> 目前暂无可用公共 CDN。
 
 欢迎提交新的公共 CDN 源。
 
