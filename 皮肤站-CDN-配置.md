@@ -12,7 +12,7 @@
 
 由第三方维护，选择其中一个地址填入「静态文件 CDN」插件配置页面中即可。
 
-> 目前暂无可用公共 CDN。
+- MaHua's mirror：http://bs-mirror.i-creator.cn/resources
 
 欢迎提交新的公共 CDN 源。
 
