@@ -11,6 +11,7 @@
 * 安装与使用
   * [版本说明](https://github.com/bs-community/blessing-skin-server/wiki/%E7%89%88%E6%9C%AC%E8%AF%B4%E6%98%8E)
   * [快速安装向导 🎉](https://github.com/bs-community/blessing-skin-server/wiki/%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%85%E5%90%91%E5%AF%BC)
+  * [从 v3.5.0 升级到 v4.0.0](https://github.com/bs-community/blessing-skin-server/wiki/%E4%BB%8E-v3.5.0-%E5%8D%87%E7%BA%A7%E5%88%B0-v4.0.0)
   * [如何填写 .env 配置文件](https://github.com/bs-community/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E5%A1%AB%E5%86%99-.env-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6)
   * [如何配置皮肤 Mod](https://github.com/bs-community/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E7%9A%AE%E8%82%A4-Mod)
   * [游戏中不显示皮肤的可能原因](https://github.com/bs-community/blessing-skin-server/wiki/%E6%B8%B8%E6%88%8F%E4%B8%AD%E4%B8%8D%E6%98%BE%E7%A4%BA%E7%9A%AE%E8%82%A4%E7%9A%84%E5%8F%AF%E8%83%BD%E5%8E%9F%E5%9B%A0)
