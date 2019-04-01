@@ -27,11 +27,11 @@
 
 ## 配置文件 `.env` 在哪？
 
-请仔细阅读 [Wiki - 如何填写 .env 配置文件？](https://github.com/printempw/blessing-skin-server/wiki/如何填写-.env-配置文件)
+请仔细阅读 [Wiki - 如何填写 .env 配置文件？](https://github.com/bs-community/blessing-skin-server/wiki/如何填写-.env-配置文件)
 
 ## 目录下没有 `setup` 这个文件夹啊，怎么访问？
 
-这是因为 Blessing Skin v3 使用了 URL 重写来实现路由功能（即俗称的伪静态），具体请自行搜索。
+这是因为 Blessing Skin 使用了 URL 重写来实现路由功能（即俗称的伪静态），具体请自行搜索。
 
 ## 提示「根目录下没有 `vendor` 文件夹」？
 
@@ -54,7 +54,7 @@
 
 ## 404 Not Found
 
-如果你可以访问首页，其他页面都是 404，请检查你的 URL 重写（伪静态）规则**是否生效**。
+如果你可以访问首页，其他页面都是 404，请检查你的 URL 重写（伪静态）规则 **是否生效**。
 
 如果你是安装在子目录，请继续往下看。
 
@@ -213,7 +213,7 @@ Permission 字段说明
 
 ------------------
 
-如果你看完了上面的 FAQ，并**确定这些都不是你出现的状况**，你可以向开发者报告问题了。
+如果你看完了上面的 FAQ，并 **确定这些都不是你出现的状况**，你可以向开发者报告问题了。
 
 报告之前，请先阅读一遍：[报告问题的正确姿势](https://github.com/printempw/blessing-skin-server/wiki/%E6%8A%A5%E5%91%8A%E9%97%AE%E9%A2%98%E7%9A%84%E6%AD%A3%E7%A1%AE%E5%A7%BF%E5%8A%BF)。
 
