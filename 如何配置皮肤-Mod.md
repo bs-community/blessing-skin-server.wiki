@@ -1,3 +1,11 @@
+## TL;DR
+
+推荐您直接前往「插件市场」安装「配置生成」插件，这个插件会提供友好的界面帮助您生成 JSON 配置。
+
+We recommend you to open "Plugins Marketplace" and install "Config Generator" plugin, and this plugin will provide a friendly UI to help you generate JSON configuration.
+
+-------------------
+
 Blessing Skin 只是一个皮肤站程序，仅仅是提供了上传、存储、检索、分享玩家皮肤的功能。想要在 Minecraft 游戏中显示您之前在皮肤站中上传的皮肤的话，您还需要「自定义皮肤 Mod」的帮助。
 
 目前 Blessing Skin 支持的皮肤 Mod 有：
