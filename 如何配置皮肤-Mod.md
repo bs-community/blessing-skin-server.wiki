@@ -10,7 +10,7 @@ Blessing Skin 只是一个皮肤站程序，仅仅是提供了上传、存储、
 
 ### CustomSkinLoader 13.1 及以上（推荐）
 
-CustomSkinLoader 13.1 经过作者的完全重写，支持了 CSL API，并且使用了高端洋气的 JSON 配置文件。你问我 JSON 是什么？为什么不去问问神奇海螺呢。
+CustomSkinLoader 13.1 经过作者的完全重写，支持了 CSL API，并且使用了高端洋气的 JSON 配置文件。
 
 配置文件位于 `.minecraft/CustomSkinLoader/CustomSkinLoader.json`，你需要在 loadlist 数组最顶端加入你的皮肤站配置。
 
