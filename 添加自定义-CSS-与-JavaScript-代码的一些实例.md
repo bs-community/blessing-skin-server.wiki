@@ -87,24 +87,6 @@ JavaScript:
 })(jQuery);
 ```
 
-## 用户中心首页积分的动画滚动效果
-
-JavaScript:
-
-```js
-$('#score').each(function () {
-    $(this).prop('counter',0).animate({
-        counter: $(this).text()
-    }, {
-        duration: 1500, // 动画持续时间，单位毫秒
-        easing: 'swing',
-        step: function (now) {
-            $(this).text(Math.ceil(now));
-        }
-    });
-});
-```
-
 ## 添加自定义 JavaScript 脚本引用
 
 默认后台「自定义 JavaScript」里填写的是 `<script>` 标签里面的内容，所以你无法直接在其中直接使用 `<script src="">` 引用外部 JavaScript 脚本。但是，你可以使用某些神秘的技巧来达成这一目的（其实就是 XSS 攻击的原理啦）。
