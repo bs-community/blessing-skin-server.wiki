@@ -2,7 +2,7 @@
 
 1. 修改 `.env` 中的 `PWD_METHOD` 为 `CrazyCrypt1`；
 2. 执行安装操作，登录管理员账号；
-3. 启用「数据对接」插件并 [正确填写配置](https://github.com/printempw/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E5%A1%AB%E5%86%99%E6%95%B0%E6%8D%AE%E5%AF%B9%E6%8E%A5%E9%85%8D%E7%BD%AE)；
+3. 启用「数据对接」插件并 [正确填写配置](https://github.com/bs-community/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E5%A1%AB%E5%86%99%E6%95%B0%E6%8D%AE%E5%AF%B9%E6%8E%A5%E9%85%8D%E7%BD%AE)；
 4. 绑定游戏角色名；
 5. 完成。
 
