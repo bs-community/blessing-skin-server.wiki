@@ -12,8 +12,6 @@
 * [Maximum function nesting level of '100' reached](#user-content-maximum-function-nesting-level-of-100-reached)
 * [getdate(): It is not safe to rely on the system's timezone settings](#getdate-it-is-not-safe-to-rely-on-the-systems-timezone-settings)
 * [只有图片无法显示，其他都正常](#user-content-%E5%8F%AA%E6%9C%89%E5%9B%BE%E7%89%87%E6%97%A0%E6%B3%95%E6%98%BE%E7%A4%BA%E5%85%B6%E4%BB%96%E9%83%BD%E6%AD%A3%E5%B8%B8)
-* [如何将皮肤站安装在子目录？](#user-content-%E5%A6%82%E4%BD%95%E5%B0%86%E7%9A%AE%E8%82%A4%E7%AB%99%E5%AE%89%E8%A3%85%E5%9C%A8%E5%AD%90%E7%9B%AE%E5%BD%95)
-* [我的 nginx.conf 配置文件在哪？](#user-content-%E6%88%91%E7%9A%84-nginxconf-%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E5%9C%A8%E5%93%AA)
 * [如何对接 Authme/Discuz？](#user-content-%E5%A6%82%E4%BD%95%E5%AF%B9%E6%8E%A5-authmecrazylogindiscuz)
 * [上传的皮肤跑哪里去了？](#user-content-%E4%B8%8A%E4%BC%A0%E7%9A%84%E7%9A%AE%E8%82%A4%E8%B7%91%E5%93%AA%E9%87%8C%E5%8E%BB%E4%BA%86)
 * [那我要怎么直接访问皮肤文件？](#user-content-%E9%82%A3%E6%88%91%E8%A6%81%E6%80%8E%E4%B9%88%E7%9B%B4%E6%8E%A5%E8%AE%BF%E9%97%AE%E7%9A%AE%E8%82%A4%E6%96%87%E4%BB%B6)
@@ -105,33 +103,6 @@ Warning: getdate(): It is not safe to rely on the system's timezone settings. Yo
 ## 只有图片无法显示，其他都正常
 
 请参考：[Issue #46 - 图片无法显示](https://github.com/printempw/blessing-skin-server/issues/46)
-
-## 如何将皮肤站安装在子目录？
-
-你只需要修改站点的重写规则。
-
-- Nginx
-
-```
-location /子目录名/ {
-    try_files $uri $uri/ /index.php?$query_string;
-}
-
-location ~ /子目录名/\. { deny all; }
-location /子目录名/storage { deny all; }
-```
-
-- Apache
-
-修改 `.htaccess` 中的 `RewriteBase /` 为 `RewriteBase /子目录名`。
-
-如果 `RewriteBase /` 这一句被注释了，请取消其注释（删去最前面的 `#` 符号）再编辑。
-
-## 我的 `nginx.conf` 配置文件在哪？
-
-问你自己啊，我怎么知道。
-
-实在不会就去用 Apache，简单方便。
 
 ## 如何对接 Authme/CrazyLogin/Discuz？
 
