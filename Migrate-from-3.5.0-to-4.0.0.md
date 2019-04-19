@@ -24,7 +24,7 @@ DocumentRoot "E:/Apps/xampp/htdocs/public"
 
 ### For Nginx
 
-修改您的 `nginx.conf` 文件。修改 `server` 块下的 `root` 项。例如，假设原来的配置是这样的（忽略配置文件中的其它部分）：
+Open `nginx.conf` and modify the `root` configuration item of the `server` block. Suppose your original configuration is like this (other parts of the configuration are omitted):
 
 ```config
 server {
@@ -32,7 +32,7 @@ server {
 }
 ```
 
-则改为：
+Update it as:
 
 ```config
 server {
