@@ -84,6 +84,6 @@ It will take several minutes to finish. (Depends on the scale of your website.)
 
 You'll be asked to update and you just need to click "Next".
 
-## 7. Complete！
+## 7. Complete!
 
 Old authentication state will be invalidated. Just need to login again.
