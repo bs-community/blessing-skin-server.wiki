@@ -12,6 +12,8 @@
 
 由第三方维护，选择其中一个地址填入「静态文件 CDN」插件配置页面中即可。
 
+> 注意，我们无法 100% 保证第三方 CDN 的安全。请谨慎使用，防止恶意代码的注入。
+
 |名称|地址|
 |-|-|
 |MintTang-BSCDN|https://bs-cdn.minttang.cn/resources|
