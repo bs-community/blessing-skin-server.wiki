@@ -12,7 +12,9 @@
 
 由第三方维护，选择其中一个地址填入「静态文件 CDN」插件配置页面中即可。
 
-- MaHua's mirror：http://bs-mirror.i-creator.cn/resources
+|名称|地址|
+|-|-|
+|MintTang-BSCDN|https://bs-cdn.minttang.cn/resources|
 
 欢迎提交新的公共 CDN 源。
 
