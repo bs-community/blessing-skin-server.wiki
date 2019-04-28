@@ -1,1 +1,0 @@
-如果你在寻找「插件市场」功能，请移步 [g-plane/unofficial-plugins-market](https://github.com/g-plane/unofficial-plugins-market)，并仔细阅读 [Wiki - 插件系统介绍](https://github.com/printempw/blessing-skin-server/wiki/%E6%8F%92%E4%BB%B6%E7%B3%BB%E7%BB%9F%E4%BB%8B%E7%BB%8D)。
