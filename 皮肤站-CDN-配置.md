@@ -16,7 +16,6 @@
 
 |名称|地址|
 |-|-|
-|MintTang-BSCDN|https://bs-cdn.minttang.cn/resources|
 
 欢迎提交新的公共 CDN 源。
 
