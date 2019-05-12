@@ -36,7 +36,7 @@
 嗯，有两种解决方法：
 
 1. 自己使用 composer 安装依赖库
-2. 给我认认真真地再看一遍 [Wiki - 快速安装向导 - 下载安装包](https://github.com/printempw/blessing-skin-server/wiki/%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%85%E5%90%91%E5%AF%BC#%EF%B8%8F-%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%8C%85)
+2. 给我认认真真地再看一遍 [Wiki - 快速安装向导 - 下载安装包](https://github.com/bs-community/blessing-skin-server/wiki/%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%85%E5%90%91%E5%AF%BC#%EF%B8%8F-%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%8C%85)
 
 ## 500 Internal Server Error
 
@@ -114,7 +114,7 @@ Warning: getdate(): It is not safe to rely on the system's timezone settings. Yo
 
 ## 那我要怎么直接访问皮肤文件？
 
-皮肤站提供了各种 API 让你能够获取指定的皮肤文件。当然如果你只是想要在游戏内显示皮肤的话，直接给 Mod 提供一个 JSON Profile 的地址即可，其他操作 Mod 会替你自动完成：[Wiki - 如何配置皮肤 Mod？](https://github.com/printempw/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E7%9A%AE%E8%82%A4-Mod%EF%BC%9F)
+皮肤站提供了各种 API 让你能够获取指定的皮肤文件。当然如果你只是想要在游戏内显示皮肤的话，直接给 Mod 提供一个 JSON Profile 的地址即可，其他操作 Mod 会替你自动完成：[Wiki - 如何配置皮肤 Mod？](https://github.com/bs-community/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E7%9A%AE%E8%82%A4-Mod)
 
 ```
 # 获取玩家的皮肤/披风
@@ -129,7 +129,7 @@ example.com/textures/{hash}
 
 ## 游戏中不显示皮肤？
 
-请阅读 [Wiki - 游戏中不显示皮肤的可能原因](https://github.com/printempw/blessing-skin-server/wiki/%E6%B8%B8%E6%88%8F%E4%B8%AD%E4%B8%8D%E6%98%BE%E7%A4%BA%E7%9A%AE%E8%82%A4%E7%9A%84%E5%8F%AF%E8%83%BD%E5%8E%9F%E5%9B%A0)。
+请阅读 [Wiki - 游戏中不显示皮肤的可能原因](https://github.com/bs-community/blessing-skin-server/wiki/%E6%B8%B8%E6%88%8F%E4%B8%AD%E4%B8%8D%E6%98%BE%E7%A4%BA%E7%9A%AE%E8%82%A4%E7%9A%84%E5%8F%AF%E8%83%BD%E5%8E%9F%E5%9B%A0)。
 
 ## 如何上传 鞘翅/翅膀/Elytra 的材质？
 
@@ -186,6 +186,6 @@ Permission 字段说明
 
 如果你看完了上面的 FAQ，并 **确定这些都不是你出现的状况**，你可以向开发者报告问题了。
 
-报告之前，请先阅读一遍：[报告问题的正确姿势](https://github.com/printempw/blessing-skin-server/wiki/%E6%8A%A5%E5%91%8A%E9%97%AE%E9%A2%98%E7%9A%84%E6%AD%A3%E7%A1%AE%E5%A7%BF%E5%8A%BF)。
+报告之前，请先阅读一遍：[报告问题的正确姿势](https://github.com/bs-community/blessing-skin-server/wiki/%E6%8A%A5%E5%91%8A%E9%97%AE%E9%A2%98%E7%9A%84%E6%AD%A3%E7%A1%AE%E5%A7%BF%E5%8A%BF)。
 
 不提供详细信息的单纯的抱怨将不会被理会 :) 感谢你的配合
