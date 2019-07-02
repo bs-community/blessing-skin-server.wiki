@@ -16,6 +16,7 @@
 
 |名称|地址|
 |-|-|
+|hempflower|https://bs-mirror.i-creator.cn/v4/|
 
 欢迎提交新的公共 CDN 源。
 
