@@ -102,7 +102,7 @@ Warning: getdate(): It is not safe to rely on the system's timezone settings. Yo
 
 ## 只有图片无法显示，其他都正常
 
-请参考：[Issue #46 - 图片无法显示](https://github.com/printempw/blessing-skin-server/issues/46)
+请参考：printempw/blessing-skin/server#46
 
 ## 如何对接 Authme/CrazyLogin/Discuz？
 
@@ -117,10 +117,10 @@ Warning: getdate(): It is not safe to rely on the system's timezone settings. Yo
 皮肤站提供了各种 API 让你能够获取指定的皮肤文件。当然如果你只是想要在游戏内显示皮肤的话，直接给 Mod 提供一个 JSON Profile 的地址即可，其他操作 Mod 会替你自动完成：[Wiki - 如何配置皮肤 Mod？](https://github.com/bs-community/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E7%9A%AE%E8%82%A4-Mod)
 
 ```
-# 获取玩家的皮肤/披风
+# 获取指定角色的皮肤/披风
 example.com/{skin|cape}/{username}.png
-# 指定获取玩家的 Steve/Alex 模型的皮肤
-example.com/skin/{username}-{steve|alex}.png
+# 获取指定角色的头像
+example.com/avatar/{size}/{username}.png
 # 通过材质 ID 获取皮肤
 example.com/raw/{tid}.png
 # 通过材质 Hash 获取皮肤
