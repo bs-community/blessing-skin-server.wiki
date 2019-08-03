@@ -102,7 +102,7 @@ Warning: getdate(): It is not safe to rely on the system's timezone settings. Yo
 
 ## 只有图片无法显示，其他都正常
 
-请参考：printempw/blessing-skin-server#46
+请参考：[printempw/blessing-skin-server#46 - 图片无法显示](https://github.com/printempw/blessing-skin-server/issues/46)
 
 ## 如何对接 Authme/CrazyLogin/Discuz？
 
