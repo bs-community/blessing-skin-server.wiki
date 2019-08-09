@@ -78,6 +78,14 @@ php artisan bs:migrate-v4:players-table
 php artisan bs:migrate-v4:closet
 ```
 
+If you're upgrading from 3.5.0 to 4.4.0 directly, you should run the commands below additionally:
+
+```sh
+php artisan jwt:secret
+php artisan passport:keys
+php artisan bs:migrate-v4:likes
+```
+
 It will take several minutes to finish. (Depends on the scale of your website.)
 
 ## 6. Open browser and visit your website.
