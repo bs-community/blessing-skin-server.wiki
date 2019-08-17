@@ -29,13 +29,15 @@
 
 ## 目录下没有 `setup` 这个文件夹啊，怎么访问？
 
-这是因为 Blessing Skin 使用了 URL 重写来实现路由功能（即俗称的伪静态），具体请自行搜索。
+Blessing Skin 使用了 URL 重写来实现路由功能（即俗称的伪静态），具体请自行搜索。
+
+一般来说，只要你按照 [Wiki - 快速安装向导 - 配置 URL 重写规则](https://github.com/bs-community/blessing-skin-server/wiki/%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%85%E5%90%91%E5%AF%BC#%EF%B8%8F-%E9%85%8D%E7%BD%AE-url-%E9%87%8D%E5%86%99%E8%A7%84%E5%88%99%E4%BC%AA%E9%9D%99%E6%80%81) 正确配置了 URL 重写之后，你就能正常安装和使用 Blessing Skin。
 
 ## 提示「根目录下没有 `vendor` 文件夹」？
 
 嗯，有两种解决方法：
 
-1. 自己使用 composer 安装依赖库
+1. 自己使用 Composer 安装依赖库
 2. 给我认认真真地再看一遍 [Wiki - 快速安装向导 - 下载安装包](https://github.com/bs-community/blessing-skin-server/wiki/%E5%BF%AB%E9%80%9F%E5%AE%89%E8%A3%85%E5%90%91%E5%AF%BC#%EF%B8%8F-%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85%E5%8C%85)
 
 ## 500 Internal Server Error
@@ -46,15 +48,13 @@
 
 > 解决方法：
 > 
-> 请在皮肤站根目录下运行 `chown -R www ./`。（`www` 换成您的服务器上相应的用户，如 `apache` 等）
+> 请在皮肤站根目录下运行 `chown -R www ./`。（`www` 换成你的服务器上相应的用户，如 `apache` 等）
 
 如果有，就不会只显示 500 错误了，除非你自行修改了文件。
 
 ## 404 Not Found
 
 如果你可以访问首页，其他页面都是 404，请检查你的 URL 重写（伪静态）规则 **是否生效**。
-
-如果你是安装在子目录，请继续往下看。
 
 如果所有页面（包括 `/index.php`）都是 404，请检查你自己的 Web 服务器配置。
 
@@ -104,9 +104,11 @@ Warning: getdate(): It is not safe to rely on the system's timezone settings. Yo
 
 请参考：[printempw/blessing-skin-server#46 - 图片无法显示](https://github.com/printempw/blessing-skin-server/issues/46)
 
-## 如何对接 Authme/CrazyLogin/Discuz？
+## 如何对接 AuthMe / CrazyLogin / Discuz？
 
-请去插件市场下载数据对接插件。
+AuthMe / Discuz：请在插件市场中下载数据对接插件。
+
+CrazyLogin：自 Blessing Skin Server v4 起，CrazyLogin 数据对接已不受 Blessing Skin Community 支持。如果你想对接 CrazyLogin，请自行编写插件，或者使用 v3 及以下版本的 Blessing Skin Server。
 
 ## 上传的皮肤跑哪里去了？
 
@@ -114,7 +116,7 @@ Warning: getdate(): It is not safe to rely on the system's timezone settings. Yo
 
 ## 那我要怎么直接访问皮肤文件？
 
-皮肤站提供了各种 API 让你能够获取指定的皮肤文件。当然如果你只是想要在游戏内显示皮肤的话，直接给 Mod 提供一个 JSON Profile 的地址即可，其他操作 Mod 会替你自动完成：[Wiki - 如何配置皮肤 Mod？](https://github.com/bs-community/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E7%9A%AE%E8%82%A4-Mod)
+皮肤站提供了各种 API 让你能够获取指定的皮肤文件。当然如果你只是想要在游戏内显示皮肤的话，直接给 Mod 提供一个 JSON Profile 的地址即可，其他操作 Mod 会替你自动完成：[Wiki - 如何配置皮肤 Mod](https://github.com/bs-community/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E7%9A%AE%E8%82%A4-Mod)
 
 ```
 # 获取指定角色的皮肤/披风
