@@ -108,13 +108,13 @@ Warning: getdate(): It is not safe to rely on the system's timezone settings. Yo
 
 AuthMe / Discuz：请在插件市场中下载数据对接插件。
 
-CrazyLogin：自 Blessing Skin Server v4 起，CrazyLogin 数据对接已不受 Blessing Skin Community 支持。如果你想对接 CrazyLogin，请自行编写插件，或者使用 v3 及以下版本的 Blessing Skin Server。
+CrazyLogin：自 Blessing Skin Server v4 起，CrazyLogin 数据对接不受 Blessing Skin Community 支持。如果你想对接 CrazyLogin，请自行编写插件，或者使用 v3 及以下版本的 Blessing Skin Server。
 
 ## 上传的皮肤跑哪里去了？
 
 皮肤文件都被重命名为文件的 SHA256 Hash 并保存至 `/storage/textures` 文件夹下。你可以直接使用图片查看软件打开它们。
 
-## 那我要怎么直接访问皮肤文件？
+## 我要怎么直接访问皮肤文件？
 
 皮肤站提供了各种 API 让你能够获取指定的皮肤文件。当然如果你只是想要在游戏内显示皮肤的话，直接给 Mod 提供一个 JSON Profile 的地址即可，其他操作 Mod 会替你自动完成：[Wiki - 如何配置皮肤 Mod](https://github.com/bs-community/blessing-skin-server/wiki/%E5%A6%82%E4%BD%95%E9%85%8D%E7%BD%AE%E7%9A%AE%E8%82%A4-Mod)
 
@@ -154,7 +154,6 @@ example.com/textures/{hash}
 
 1. 使用皮肤站自带的「找回密码功能」
 2. 使用一个「新密码」注册一个新用户，然后在数据库 `users` 表中用新注册用户的 `password` 字段内容替换掉你原来那个用户的 `password` 字段。替换完成后你就可以使用「新密码」登录你原来的账户了。
-3. 注意，第二条在对接 CrazyLogin 时**无效**。
 
 ## 手贱开了邮箱验证咋办？
 
