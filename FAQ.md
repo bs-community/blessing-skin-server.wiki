@@ -144,11 +144,9 @@ example.com/textures/{hash}
 - https://minecraft-zh.gamepedia.com/index.php?title=%E9%9E%98%E7%BF%85&variant=zh
 - https://minecraft-zh.gamepedia.com/index.php?title=%E6%8A%AB%E9%A3%8E&variant=zh
 
-如何在皮肤库中查看一个披风是否带有鞘翅材质？
+### 如何在皮肤库中查看一个披风是否带有鞘翅材质？
 
-在皮肤库材质详情页的「详细信息」中，点击 Hash 右侧的链接查看披风原图即可。
-
-![Snipaste_2018-02-22_11-32-00.png](https://i.loli.net/2018/02/22/5a8e39b911792.png)
+访问 `/raw/{tid}.png` 或者 `/textures/{hash}` 查看披风原图。
 
 ## 忘了密码咋办
 
